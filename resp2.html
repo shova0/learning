@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .grid-wrapper {
+        grid-template-columns: repeat(4, 1fr);
+        display: grid;
+        gap: 20px;
+    }
+
+    .box {
+        height: 400px;
+
+        background-color: red;
+    }
+    @media (max-width:1200px){
+        .box{
+            background-color: yellow;
+        }
+    }
+    @media (max-width:991px){
+        .box{
+            background-color:palevioletred
+        }
+        .grid-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+       
+    }
+
+    }
+    @media (max-width:767px){
+        .box{
+            background-color: black
+        }
+        .grid-wrapper {
+        grid-template-columns: repeat(1, 1fr);
+       
+    }
+    }
+    @media (max-width:480px){
+        .box{
+            background-color: brown;
+        }
+    }
+</style>
+
+<body>
+    <div class="grid-wrapper">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+
+</body>
+
+</html>

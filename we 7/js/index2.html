@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <input type="password" name="" id="password">
+    <button id="show">Show</button>
+    <button id="hide">Hide</button>
+
+<script>
+    var passwordInput = document.getElementById("password");
+    var showButton = document.getElementById("show");
+    var hideButton = document.getElementById("hide");
+
+    showButton.addEventListener("click", function() {
+        if (passwordInput.type === "password") {
+            passwordInput.type = "text";
+            showButton.innerText = "Hide";
+        } else {
+            passwordInput.type = "password";
+            showButton.innerText = "Show";
+        }
+    });
+
+    hideButton.addEventListener("click", function() {
+        passwordInput.type = "password";
+        showButton.innerText = "Show";
+    });
+</script>
+    
+</body>
+</html>

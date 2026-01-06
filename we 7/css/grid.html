@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grid-item{
+            height: 200px;
+            color: white;
+            background-color: red;
+        }
+        .grid-wrapper{
+            display: grid;
+            gap: 20px;
+            grid-template-columns:repeat(4,1fr);
+            
+        }
+        .grid-item:first-child{
+            grid-column-start: 1;
+            grid-column-end: 3;
+        }
+        
+        .grid-item:{
+            grid-column-start: 3;
+            grid-column-end: 5;
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="grid-wrapper">
+        <div class="grid-item">w</div>
+        <div class="grid-item">w</div>
+        <div class="grid-item">w</div>
+        <div class="grid-item">ww</div>
+        <div class="grid-item">ww</div>
+        <div class="grid-item">ww</div>
+       
+
+    </div>
+    
+</body>
+</html>

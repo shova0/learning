@@ -1,0 +1,25 @@
+.box{
+     height:  500px;
+      width:  500px;
+       background-color:  green ;
+   margin: 50px ;
+    padding:  20px;
+     border-width:  5px;
+      border-color:  red;
+       border-style:  solid ;
+        border-radius:  50px;
+         margin: 0px auto;
+        
+}
+ .box p{
+     color:  white ;
+      text-align:  justify ;
+       font-size:  15px;
+       line-height:  30px;
+       letter-spacing:  2px;
+        
+ }
+ .box h6{
+     text-align: right  ;
+     
+ }

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .flex-wrapper {
+            height: 400px;
+            width: 400px;
+            border: 1px solid black;
+            margin: 0px auto;
+            position: relative;
+
+        }
+
+        .box {
+            height: 50px;
+            width: 50px;
+            background-color: green;
+            position: absolute;
+            bottom: 0px;
+            right: 0px;
+            z-index: 1;
+
+        }
+
+        .box-1 {
+            height: 200px;
+            width: 200px;
+            background-color: black;
+            position: absolute;
+            bottom: 0px;
+            right: 0px;
+
+        }
+    </style>
+</head>
+
+<body>
+     z-index ma jasko value high xa tyo nai agadi aauxa . suppose .boz ko z-index:1; xa so .box agadi aayo
+
+    <div class="flex-wrapper">
+        <div class="box">
+            box
+        </div>
+        <div class="box-1">
+
+        </div>
+    </div>
+
+</body>
+
+</html>

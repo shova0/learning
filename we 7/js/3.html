@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            height: 200px;
+            width: 200px;
+            background-color: green;
+           
+        }
+        .circle {
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div id="box" class="box"></div> 
+    <button onclick="Circle()">Circle</button> 
+
+    <script>
+        var Circle = () => {
+            var box = document.getElementById("box"); 
+            box.classList.add("circle"); 
+        };
+    </script>
+</body>
+</html>

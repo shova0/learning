@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="h2"></p>
+    <button type="click"></button>
+    
+</body>
+<script>
+    var x=document.getElementById("h2")
+   x=addEventListener(mouseover,myfirstfunction);
+   x=addEventListener(mouseout,myecondfunction);
+   x=addEventListener(click,mythirdfunction);
+
+   function myfirstfunction(){
+    document.getElementById("h2").innerHTML+=mouseover;
+   }
+   function myecondfunction(){
+    document.getElementById("h2").innerHTML+=mouseout;
+   }
+   function myThirdFunction(){
+    document.getElementById("h2").innerHTML+=click;
+   }
+</script>
+</html>
